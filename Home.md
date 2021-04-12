@@ -151,13 +151,10 @@ chapter1
 *c:\hoomans\chapter1.fud*
 
 ```
-Un giorno Trurl il costruttore montò una macchina in 
-grado di creare tutto quello che cominciava per n. 
-Terminato che ebbe il marchingegno, lo collaudò chiedendogli 
-di creare nacchere, e poi noccioline e negligé - che la 
-macchina debitamente fabbricò - e di nascondere il tutto 
-in un narghilè pieno di nepente e di numerosi altri narcotici. 
-Il congegno eseguì alla lettera le istruzioni.
+People assume that time is a strict progression 
+of cause to effect,  but actually, from a nonlinear, 
+non-subjective viewpoint, it's more like a big ball 
+of wibbly-wobbly, timey-wimey... stuff.
 ```
 
 Obtaining the equivalent of: 
@@ -168,13 +165,10 @@ hooman
 
 chapter1
     <<
-        Un giorno Trurl il costruttore montò una macchina in
-        grado di creare tutto quello che cominciava per n. 
-        Terminato che ebbe il marchingegno, lo collaudò chiedendogli
-        di creare nacchere, e poi noccioline e negligé - che la 
-        macchina debitamente fabbricò - e di nascondere il tutto 
-        in un narghilè pieno di nepente e di numerosi altri narcotici. 
-        Il congegno eseguì alla lettera le istruzioni.
+        People assume that time is a strict progression 
+        of cause to effect,  but actually, from a nonlinear, 
+        non-subjective viewpoint, it's more like a big ball 
+        of wibbly-wobbly, timey-wimey... stuff.
     >>
 ```
 
